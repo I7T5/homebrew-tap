@@ -1,6 +1,6 @@
 cask "edmund" do
-  version "0.8.4"
-  sha256 "b08a6f1edda9ae2b6fa3e35f33834845112d6084f09d6f3bd2e0d3b612e09186"
+  version "0.9.0"
+  sha256 "a02d7cb3da15a659bfd5b90d1bd7d51292323070f58d2faff29cbe7787dee9a2"
 
   url "https://github.com/I7T5/Edmund/releases/download/v#{version}/Edmund-#{version}.dmg"
   name "Edmund"
